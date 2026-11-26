@@ -1,0 +1,10 @@
+Working directory: /tmp/twm-research-fr45id0i/research/TWM_ORION_F24_F25_RESEARCH_CYCLE
+Command: ['/opt/pyvenv/bin/python', 'verify_release.py']
+MANIFEST PASS 277
+TESTS PASSED: exact shared-node binding, finite, support permutation invariant, inference isolation
+API SMOKE PASS: {'requested_mask': 14, 'selected_bindings': ((1, 12), (2, 24), (3, 0)), 'accepted': True, 'numeric_invalid': False, 'relation_conflicts': 0, 'continuous_action_edges': 3}
+REPLAY F24 mixed_OOD 811 0 MATCHED
+REPLAY F24 typed_recombination 812 1 MATCHED
+REPLAY F25 HIGH_AMP 814 2 MATCHED
+INTEGRITY PASS: F24 and F25 numerical summaries, ablation, original gates preserved
+CLEAN QA PASS in 25.1 sec

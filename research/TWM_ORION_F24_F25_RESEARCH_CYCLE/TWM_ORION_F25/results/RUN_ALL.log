@@ -1,0 +1,20 @@
+START F25 811 2026-11-06T05:14:34
+F25 811 8 / 32 elapsed 14.8
+F25 811 16 / 32 elapsed 31.6
+F25 811 24 / 32 elapsed 49.8
+F25 811 32 / 32 elapsed 68.2
+F25 FINAL 811 {'n': 32, 'teacher': {'mean_changed_ticks': 74.38, 'mean_accepted_actions': 149.72, 'mean_continuous_active_ticks': 72.84, 'mean_continuous_changed_ticks': 58.28, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 14, 'numeric_first': 0}, 'NC4': {'H90': 32, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 24, 'H16': 18, 'H90': 7, 'error_types': {'typed_or_causal': 18, 'continuous': 7}}, 'NC3+F23': {'H4': 24, 'H16': 20, 'H90': 14, 'error_types': {'typed_or_causal': 18}}, 'NC4+F22': {'H4': 32, 'H16': 28, 'H90': 19, 'error_types': {'continuous': 13}}, 'NC4+F23': {'H4': 32, 'H16': 32, 'H90': 32, 'error_types': {}}}, 'oracle_action_continuous': {'F23': {'H90': 32}, 'F22': {'H90': 19}}}
+START F25 812 2026-11-06T05:15:46
+F25 812 8 / 32 elapsed 20.5
+F25 812 16 / 32 elapsed 37.0
+F25 812 24 / 32 elapsed 51.2
+F25 812 32 / 32 elapsed 67.5
+F25 FINAL 812 {'n': 32, 'teacher': {'mean_changed_ticks': 74.16, 'mean_accepted_actions': 149.72, 'mean_continuous_active_ticks': 71.53, 'mean_continuous_changed_ticks': 57.25, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 18, 'numeric_first': 0}, 'NC4': {'H90': 30, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 24, 'H16': 21, 'H90': 12, 'error_types': {'typed_or_causal': 12, 'continuous': 8}}, 'NC3+F23': {'H4': 24, 'H16': 21, 'H90': 17, 'error_types': {'typed_or_causal': 14, 'continuous': 1}}, 'NC4+F22': {'H4': 31, 'H16': 30, 'H90': 19, 'error_types': {'continuous': 12, 'typed_or_causal': 1}}, 'NC4+F23': {'H4': 31, 'H16': 31, 'H90': 29, 'error_types': {'continuous': 1, 'typed_or_causal': 2}}}, 'oracle_action_continuous': {'F23': {'H90': 31}, 'F22': {'H90': 19}}}
+START F25 814 2026-11-06T05:16:58
+F25 814 8 / 32 elapsed 17.5
+F25 814 16 / 32 elapsed 37.0
+F25 814 24 / 32 elapsed 54.1
+F25 814 32 / 32 elapsed 73.8
+F25 FINAL 814 {'n': 32, 'teacher': {'mean_changed_ticks': 74.59, 'mean_accepted_actions': 150.44, 'mean_continuous_active_ticks': 72.31, 'mean_continuous_changed_ticks': 59.38, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 30, 'numeric_first': 0}, 'NC4': {'H90': 32, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 32, 'H16': 28, 'H90': 16, 'error_types': {'continuous': 16}}, 'NC3+F23': {'H4': 32, 'H16': 32, 'H90': 30, 'error_types': {'typed_or_causal': 2}}, 'NC4+F22': {'H4': 32, 'H16': 28, 'H90': 16, 'error_types': {'continuous': 16}}, 'NC4+F23': {'H4': 32, 'H16': 32, 'H90': 32, 'error_types': {}}}, 'oracle_action_continuous': {'F23': {'H90': 32}, 'F22': {'H90': 16}}}
+F25 DECISION REJECT_F25_PROMOTION {'high_vs_NC3_F23': True, 'high_vs_NC4_F22': True, 'F24_mixed_nonregression': True, 'F24_typed_nonregression': False, 'nonvacuous_accepted': True, 'nonvacuous_continuous': True, 'zero_action_episodes': True}
+F25 DONE ALL 2026-11-06T05:18:18

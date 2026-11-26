@@ -1,0 +1,9 @@
+{
+  "name": "f25",
+  "exit_code": 0,
+  "seconds": 14.42,
+  "command": [
+    "python",
+    "verify_release.py"
+  ]
+}

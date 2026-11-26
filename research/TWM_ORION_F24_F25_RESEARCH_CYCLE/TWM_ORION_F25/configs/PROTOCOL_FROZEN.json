@@ -1,0 +1,70 @@
+{
+  "project": "TWM ORION",
+  "stage": "F25 informative high-amplitude hybrid evaluation",
+  "status": "FROZEN_BEFORE_EXAM",
+  "parent": "F24 as independently registered mixed OOD and typed-recombination experiments; no selection of weights",
+  "rationale": "Use preexisting NC4 independently validated informative high-amplitude intervention to test whether typed structural gains compose with F23 continuous dynamics. This suite intentionally tests another regime rather than reweighting already opened F24 results.",
+  "original_precedent": "NC4 PROTOCOL_INFORMATIVE_STRESS.json frozen before original NC4 stress; same role-agnostic caps and alternating stocks, all-new world seeds",
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "world_base": 987410000,
+  "episodes_per_seed": 32,
+  "horizon": 90,
+  "amounts": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "schedules": [
+    "standard",
+    "scrambled_ood",
+    "alternate",
+    "blockmix"
+  ],
+  "profiles": [
+    "original"
+  ],
+  "graph_cycle": [
+    "complete6",
+    "alternating_bipartite",
+    "wheel6",
+    "ladder",
+    "triadbridge"
+  ],
+  "continuous_functions": [
+    "arctan_response",
+    "erf_response",
+    "cubic_response"
+  ],
+  "continuous_checkpoint_map": {
+    "811": 1701,
+    "812": 1703,
+    "814": 1701
+  },
+  "models": [
+    "NC3+F22",
+    "NC3+F23",
+    "NC4+F22",
+    "NC4+F23"
+  ],
+  "comparison": "Paired exact joint typed + continuous H90 max abs error <=0.05, own states no repair. Controls receive same support and world actions policy, no hidden law at inference.",
+  "promotion_gate": {
+    "high_amount_gain_nc4_f23_vs_nc3_f23_pp": 15,
+    "high_amount_gain_nc4_f23_vs_nc4_f22_pp": 10,
+    "no_regression_on_F24_mixed_ood": true,
+    "no_regression_on_F24_typed_recombination": true,
+    "mean_teacher_actions_min": 50,
+    "mean_continuous_changed_ticks_min": 30,
+    "zero_action_episodes_max": 0
+  },
+  "limitations": [
+    "Only generic one-way binding-to-edge coupling; typed policy does not condition on continuous graph",
+    "All nodes and predicates still fixed; no new NC5 claim",
+    "F24 original primary 10pp threshold not modified after seeing its exam; F25 is a new independent stress preregistration, and the complete F24 negative gate remains archived."
+  ],
+  "no_new_training_or_retuning": true
+}

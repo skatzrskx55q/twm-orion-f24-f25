@@ -1,0 +1,81 @@
+{
+  "world_seed": 937997858,
+  "suite": "mixed_OOD",
+  "seed": 812,
+  "episode": 22,
+  "graph": "triadbridge",
+  "family": "arctan_response",
+  "amount": 5,
+  "schedule": "alternate",
+  "profile": "original",
+  "law_diagnostic": "-++",
+  "teacher_changed_ticks": 59,
+  "teacher_accepted_actions": 177,
+  "continuous_action_ticks": 59,
+  "continuous_action_sum": 126.4286,
+  "continuous_changed_ticks": 36,
+  "typed": {
+    "NC3": {
+      "H90": 1,
+      "prefix": 90,
+      "first_error": null,
+      "numeric_first": 0
+    },
+    "NC4": {
+      "H90": 1,
+      "prefix": 90,
+      "first_error": null,
+      "numeric_first": 0
+    }
+  },
+  "continuous_oracle_typed": {
+    "F23": {
+      "H90": 1,
+      "first_error": null,
+      "max_prefix_error": 0.0254527
+    },
+    "F22": {
+      "H90": 0,
+      "first_error": 29,
+      "max_prefix_error": 0.0503607
+    }
+  },
+  "joint": {
+    "NC3+F22": {
+      "H90": 0,
+      "H16": 1,
+      "H4": 1,
+      "first_error": 29,
+      "first_002": 20,
+      "first_error_type": "continuous",
+      "max_prefix_error": 0.0503607
+    },
+    "NC3+F23": {
+      "H90": 1,
+      "H16": 1,
+      "H4": 1,
+      "first_error": null,
+      "first_002": 37,
+      "first_error_type": null,
+      "max_prefix_error": 0.0254527
+    },
+    "NC4+F22": {
+      "H90": 0,
+      "H16": 1,
+      "H4": 1,
+      "first_error": 29,
+      "first_002": 20,
+      "first_error_type": "continuous",
+      "max_prefix_error": 0.0503607
+    },
+    "NC4+F23": {
+      "H90": 1,
+      "H16": 1,
+      "H4": 1,
+      "first_error": null,
+      "first_002": 37,
+      "first_error_type": null,
+      "max_prefix_error": 0.0254527
+    }
+  }
+}

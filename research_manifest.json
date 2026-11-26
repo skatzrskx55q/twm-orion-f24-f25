@@ -1,0 +1,1114 @@
+{
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/QA_RECORD.json": {
+    "sha256": "948b3138b6b969ae57aadc3b3655b7af714025509b0679b7717484c42ae52920",
+    "size": 1094
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/README_START_HERE_RU.md": {
+    "sha256": "25b057a3e5b5a677293a7079ba7e9e7fd37a018abd54f6b49a0d8fe2c9d4bca7",
+    "size": 3871
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/RELEASE_METADATA.json": {
+    "sha256": "60eb45a4d91b5a6b7fc934523087a54387a8d3ac43a933cecf29b963abc01950",
+    "size": 768
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/code/api.py": {
+    "sha256": "993be717c5f3b9b44b75dabfedec02e15243773a8d0a333cefdc120647237bc7",
+    "size": 3913
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/code/hybrid.py": {
+    "sha256": "2f0c423b4bb267076b45f25a5a579c15db43f2bb57ae997ad33e958208b736b8",
+    "size": 16635
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/code/run_all.sh": {
+    "sha256": "b6c5b8ac5ee78ccb5bc98c4bc0a8f303f7ef36644a8d53aec9931d24785d9d27",
+    "size": 423
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/code/support_ablation.py": {
+    "sha256": "d6edfb24783b835ca1c8f634560c051267c58354d6f95a99a2e062c190bc8c2a",
+    "size": 4888
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/configs/POSTHOC_ABLATION_PROTOCOL.json": {
+    "sha256": "e497c6606b748d1d63c3a32c109d916ef15e0c6077ff9293bdb5827da2ff533c",
+    "size": 692
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/configs/POSTHOC_ABLATION_SHA256.txt": {
+    "sha256": "372d9a39e9025673c5c9f64e857a9b9fbd942e316f308386962f0849d28338e6",
+    "size": 65
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/configs/PROTOCOL_FROZEN.json": {
+    "sha256": "a2610df5540a9c58bc080652fbe3eadd27cfae243eaf83c5ce427ec1e4b48b93",
+    "size": 2983
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/configs/PROTOCOL_SHA256.txt": {
+    "sha256": "eab91e0370662008c0ae1d1bc0e3c6ef0a4e4257b829f0173cec87ea1e2522b7",
+    "size": 65
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/ABLATION.log": {
+    "sha256": "692c24d76cad47035eef8fc5b141144f8e41034ed04b14a14ef37aed9a665b07",
+    "size": 430
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/RUN_ALL.log": {
+    "sha256": "7e0f2ca05460fc8f4a52f946c1caad7517a017cd3562e7139e9e751454123e56",
+    "size": 6716
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/SUMMARY.json": {
+    "sha256": "e65d83808b79f09717ad48a14598dc2d47061944530fb1c23e50a79ae93791bb",
+    "size": 3360
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/SUPPORT_ABLATION.json": {
+    "sha256": "156efc4f7c47596a7a59128c3f13751d70416dad23ef14dbcad065f764ff1147",
+    "size": 22282
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/mixed_OOD_811.json": {
+    "sha256": "55896e5403dea394377904a7bcfd226d546f33dcee7cc10df9d9f4a24ce387a5",
+    "size": 49079
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/mixed_OOD_812.json": {
+    "sha256": "2d0af995ccc4bc2830875629f24b7ba1f1c557dd092355ef5513e1a092612580",
+    "size": 48837
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/mixed_OOD_814.json": {
+    "sha256": "dfbd59632a66f5f7ac25e9dc64d6a392ae1898ad81072a469901fb1a1abf2453",
+    "size": 48880
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_000.json": {
+    "sha256": "585fa300bd33d943802f845598ed92f33245ebeb5b99fc1119aaa7cfa447e720",
+    "size": 1654
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_001.json": {
+    "sha256": "06dfd1372afa9a214df9114f4f9a2a83f79ff0c2255957c6435afab6c570860b",
+    "size": 1636
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_002.json": {
+    "sha256": "a99c793ec4886adc0f35682e2a28d625890e3fcd796caa994cf812e58d0080c5",
+    "size": 1685
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_003.json": {
+    "sha256": "3e0075d0a70de7b5e0229af3c377d0bdc5c51d6cc3902950202246606a32ea0c",
+    "size": 1650
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_004.json": {
+    "sha256": "4fb5d0804f366ded1b493fc9429a59a8b12cf8b1cca1ef845223ef3e295fe77d",
+    "size": 1684
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_005.json": {
+    "sha256": "8ff4c780356f7b966699bd9d59e335e6b49c5c65cc1e1d02dd8dd88ef9e7e016",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_006.json": {
+    "sha256": "614bca68f400eaa3b0db2df0774c1d7aecb5d842741fc232c25de7c6e63f601f",
+    "size": 1669
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_007.json": {
+    "sha256": "be28444db77ff8c630388afe02eafbe3661d08b3032fcaf967f0932c08523889",
+    "size": 1661
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_008.json": {
+    "sha256": "e8faf50a7824cd3bea73e4cdadf3c05ab23be3e5b9d74f3fd14911dff1b49378",
+    "size": 1652
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_009.json": {
+    "sha256": "23996f38e2d6c10f9c8fa4abc088e4fa111ae1d72bdc3ceaec482646ccd56a2a",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_010.json": {
+    "sha256": "294f9c70b3bcd4bbad46ed078ff7a114c87a92dd1650b1c5a63c0be809cc29c7",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_011.json": {
+    "sha256": "83306a3980bfdb4982b156f5c179244a80790b1db22590981509bc209be85ede",
+    "size": 1651
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_012.json": {
+    "sha256": "fb8c2e51cb1f2cc028794c77bba1be997089c1ccf10939b3abc61fe996975bed",
+    "size": 1676
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_013.json": {
+    "sha256": "bf020c8fae51f1e43f27e8a5f6c130cb23b24f14787b7b270c898b90dcb10259",
+    "size": 1642
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_014.json": {
+    "sha256": "cff6af5b3848b4ddf7311911c719e1dfb1f25021903380561b55732f9f612ff2",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_015.json": {
+    "sha256": "2e837df0997f9c22028da3285651ce8bf2244089088b581c834ff6a7f78ed6e0",
+    "size": 1661
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_016.json": {
+    "sha256": "99bfa0833db3cd859ea3388f323747dc878c8a08376f21b73222f0857286cc4a",
+    "size": 1635
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_017.json": {
+    "sha256": "b75de4673ad91bf08bf78c798ed09eba0b856f25ba716a4489218a1c30a7cd4a",
+    "size": 1650
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_018.json": {
+    "sha256": "d178888fa15c6625445ea3b6c2f511b916d3fe27310c30264591feea1aa515c5",
+    "size": 1693
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_019.json": {
+    "sha256": "8f278ef435c88d755d77f674857cd8435babcce8ac3218a7d86b814a8ee0b8e9",
+    "size": 1647
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_020.json": {
+    "sha256": "7ab7f6786f2273dbdcc91b5b5229a219dc81390f93a21da7ee0f8471fcc03d0f",
+    "size": 1678
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_021.json": {
+    "sha256": "eca049b4f3c664389af6268883f24e500935088e1ba2ab7afbce9f2b20affe7b",
+    "size": 1642
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_022.json": {
+    "sha256": "dab677f810520a08d4d36ff9979b7872a4bcdd158f96a3cbca5a0da042d64183",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_811_023.json": {
+    "sha256": "184ab534ead95d49c7ffb00a0b03d9d27e16969727967efa0527ad7b20b42fd7",
+    "size": 1656
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_000.json": {
+    "sha256": "73620adf9ad4a9f08a341d6ce21ac7fee04ad2bfbefd611c1aa29d1dd760faea",
+    "size": 1643
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_001.json": {
+    "sha256": "655a3917208c09c5022da00068109c06fb3e288a88c9777d0bce1f2e75f9ee01",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_002.json": {
+    "sha256": "42c331bee0a9e6b863fc36ad6d39ad7ac4295526a6134f705260dfa29873b138",
+    "size": 1646
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_003.json": {
+    "sha256": "46ebe601987ed3689a74207eee50aef1697eb6d0d1e4a0eebc3b5f77a05ec2b8",
+    "size": 1646
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_004.json": {
+    "sha256": "ec892f74c9a47bd091caabdd5a256809a8d6df39e43c6dc9bdf1886fb92acbb5",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_005.json": {
+    "sha256": "ad14c4442325f644101d73f71157ca96c474c331e8dca856090cdda915436643",
+    "size": 1649
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_006.json": {
+    "sha256": "0f59acd37af0434607f8d5a6a0392c5469a2cffe525d09faaed8e03de0b263c5",
+    "size": 1639
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_007.json": {
+    "sha256": "a4b71ec9e3799d755d7d10ba851f4d641d8839fb8e3c2955d6d07851b7c15513",
+    "size": 1666
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_008.json": {
+    "sha256": "44d10bbc013f562d1a4a74626a071e6775edb52a03cea8f6de20747fa27ee688",
+    "size": 1644
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_009.json": {
+    "sha256": "bb943de2b42593760232f1cf94eb55cef74466333dafcf408fa5a7ee692c2ddd",
+    "size": 1672
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_010.json": {
+    "sha256": "d52da9f5fd2ba252383fe29398a728bd5136f5322f279ff82bd87c35765e6c9d",
+    "size": 1648
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_011.json": {
+    "sha256": "6d150ea628521cf4a4cf1b7a13d1cd1768fbe84070c89b0df18fcbee633fc87d",
+    "size": 1635
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_012.json": {
+    "sha256": "257220b750a16a1aea5a1ea5faed0fcbd038c2c7c6413fbc8738b8b253c6bda9",
+    "size": 1645
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_013.json": {
+    "sha256": "bffc2dcb8cccb9c762bb63c212e0521e274ea929db56074ac485c0d0d2efc813",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_014.json": {
+    "sha256": "6847a3ed9e4046f36a3ff9cc50ef85ee939b113df37bdc992028d27b85272bc4",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_015.json": {
+    "sha256": "34fdb752332e0d8e9a5dec3f226cbda4d6bdfa53a67ebbcce608febc735023a2",
+    "size": 1640
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_016.json": {
+    "sha256": "da1198a8fa880370b1f2c38b57bd185fc7b039658c8c882c7ed5c6e93a4a95cf",
+    "size": 1650
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_017.json": {
+    "sha256": "3ce3c285a8958e404e9db0a1ee094563ca11cebf0160286898fa78542f164502",
+    "size": 1649
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_018.json": {
+    "sha256": "8dcfd13216e20c9ca240b2b2c5ff1a1fbe99642a4b4d3f53f522a4e216ddc2e6",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_019.json": {
+    "sha256": "9cb8ce4e5a8e37cc080b7cd422b49e7cfa63326cf862b1b5521666b8bd1f20a2",
+    "size": 1666
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_020.json": {
+    "sha256": "fb6f9539bd7204427bff2b91c098fb9e6ff89e01bc8f8178dc4bad340032ef3f",
+    "size": 1642
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_021.json": {
+    "sha256": "18d5d664535b90c09c955e331b0f92555322b9c487711ad00e1340f5b5dfa3c4",
+    "size": 1685
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_022.json": {
+    "sha256": "3aa5ef4600cc9e0f0be593715e3741ecc55219ac7dd1a95349222e2f21ac19c5",
+    "size": 1656
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_812_023.json": {
+    "sha256": "09a40afebd4ecc4bed12ba4d1fbb455a4bf6e7b1608bcfb8fab492e802439726",
+    "size": 1641
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_000.json": {
+    "sha256": "042b15fdc924fdf04364c7a772c3e975304fb33ee44d869391e123d8e75c393c",
+    "size": 1646
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_001.json": {
+    "sha256": "4b3753f4c893ab73aacc0ea27416ecc5bca0ed2d3c3d7145919a0eb6d530bc62",
+    "size": 1641
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_002.json": {
+    "sha256": "8882c2beb8cafe8d379c847fa93abe349e34231ab00eb85503fd533f968be25f",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_003.json": {
+    "sha256": "7315f36f8bdd890e21d26a32c61c5dddfb6185cd3dcef58ed56ea691981f99a1",
+    "size": 1649
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_004.json": {
+    "sha256": "a4860370ab23b41c56ce73431493ce2205cc0e5617554c1f1a21f9941b9ecb53",
+    "size": 1652
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_005.json": {
+    "sha256": "91d98e3047da01bed6f60db9dabf23a3992081d79d6307b9d0690e9bc457778a",
+    "size": 1653
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_006.json": {
+    "sha256": "7c38f4fa94b5cfcb78f13dc4ac9877df93166a73fb870a32f88e86cec22d86dc",
+    "size": 1644
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_007.json": {
+    "sha256": "db66734967e2bdce299af7a7d9931c568a53999074241f61b8513a33d5699982",
+    "size": 1691
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_008.json": {
+    "sha256": "83dad9577846aa1b8dc6c9d6b7c4519f10f40b128124cf9c2223c4334a28b5ff",
+    "size": 1654
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_009.json": {
+    "sha256": "2875094ba459867515db00f426ac6021e1a3e7299ae6b798de795503c96caf85",
+    "size": 1640
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_010.json": {
+    "sha256": "77de53616a58578e79ad166005dbb6a3e9011128721f326d4e7297eae8c60c19",
+    "size": 1645
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_011.json": {
+    "sha256": "d12d1c199c96ce52794247e1cab33660cdc5c30867075d2cde1981adf1e1d29b",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_012.json": {
+    "sha256": "deb4b6676f5e44f76efca747952031fea3aad43eb2e8dc20fc88f4c281845123",
+    "size": 1655
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_013.json": {
+    "sha256": "6ff5c4f9ce3a3e06468472c15804642139c1385ae05ee6df4d117fc1d1728707",
+    "size": 1638
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_014.json": {
+    "sha256": "0b945f5e935870275978637350332034c335bb7782e43530848b35440be8eb7a",
+    "size": 1650
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_015.json": {
+    "sha256": "f4aabd64197295db3ed98f6a126d6c24d558ef81bc00d52364955feaa61ce18e",
+    "size": 1655
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_016.json": {
+    "sha256": "6d97c59d40f055e552f3a8171db2e656d907264a891c87f7cdcf84872bde603f",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_017.json": {
+    "sha256": "31b8c3b93e6165ad92800318134baecc9ecde7c3a36ba03f80980962cb6d7541",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_018.json": {
+    "sha256": "a364ba35b08c9467a3fe86019c1dc81a998e82b5722948fde1a5820f377f0110",
+    "size": 1648
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_019.json": {
+    "sha256": "6228b8b71bbbf4b66cd6dc2ba757f187a82fbb6c61758951c09f541d841617eb",
+    "size": 1647
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_020.json": {
+    "sha256": "ebaeb6ce11d7d546b91c13ca662c58e9d9d59f39e9eb11a225c5f746123a92fc",
+    "size": 1651
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_021.json": {
+    "sha256": "63336a6629f9de51244b3d372214dd0bab081c861d665ab91a5b84aa768c630f",
+    "size": 1645
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_022.json": {
+    "sha256": "b73033d870c27fcc810de2b24557ddbc36c9c1974319d52948e61c06b22c8be6",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/mixed_OOD_814_023.json": {
+    "sha256": "71740b41a098fbefe428121fa235e0282f8bbb7feb379381f1b7cc99c0f45849",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_000.json": {
+    "sha256": "9141b8313783b213e7e69c4228086941f594aff6d51cace9dc29be654443bea2",
+    "size": 1671
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_001.json": {
+    "sha256": "3edbe03c1678eb91def54ef587acf702056e9f97b82ff2052498204631f50b2b",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_002.json": {
+    "sha256": "9c2b5653977f8f8a1c2927bdf6af4539eb162f278018baf50da3eacbacafd469",
+    "size": 1671
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_003.json": {
+    "sha256": "b5c6a9f59f2b863872a013e3f5a73880ac848bb635d83f2f98a3f8ec51b95dbc",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_004.json": {
+    "sha256": "9c147c4adea214cb9d02dfdf9d8484168ff33888510f9bb800bfafa60a5b81c9",
+    "size": 1690
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_005.json": {
+    "sha256": "cd390b8929d64eee0a4348064879c8f244ca7b40cd80bd6712e7e52a07323733",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_006.json": {
+    "sha256": "dac093f625bb4f8ef7ed369de036bbeb9cb96f25858060c2362eb9457f3e416d",
+    "size": 1661
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_007.json": {
+    "sha256": "9fb9bc5ae1be4ce6322386ce8de2084bcb926ca0a7f21415c6d2502f67b1131e",
+    "size": 1693
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_008.json": {
+    "sha256": "65888afda59737e4d569446a93e906a89012a4a6f45a372b221b81f255147540",
+    "size": 1672
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_009.json": {
+    "sha256": "b8b5dd7ff6dbb351ecb2f13ceb635ed3071df40f1865ab177a9bd09bd1459902",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_010.json": {
+    "sha256": "30bd8854da8a7b74d25c19810f698bf401bea4126652509bf946464bd8614ab1",
+    "size": 1702
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_011.json": {
+    "sha256": "a0038d96d145a981f740761b2f5b8f936496af54ace4a4724b2e6e85b0372ee4",
+    "size": 1687
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_012.json": {
+    "sha256": "d4025bb14c3bf0e6e06f7462556ed3a342d0255d70b0d4b7ab703214b7a3ad4d",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_013.json": {
+    "sha256": "270e3b17dbd042445b7e94082f3e63577c4d0fb53e9e522ca3e3129db81ab405",
+    "size": 1688
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_014.json": {
+    "sha256": "6b6b8fb77aaa5ec1e7298fa85b16bee058c123ff722645ec6af13f02a4f2067a",
+    "size": 1696
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_015.json": {
+    "sha256": "38fce228517e1e6fd869774bb01350f39db47d84f2be3201db8cf0899b795950",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_016.json": {
+    "sha256": "3b821f4ab3ee63b6d185b2c356da7f53c634eb790407627289d6a5c9bea99f4a",
+    "size": 1689
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_017.json": {
+    "sha256": "0a60fab5d175f1c101b4d115fe8d5fc480fdf5ae0eb35b08bbb5c87e110837e1",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_018.json": {
+    "sha256": "3865dded23f02dd57d34abcdde893a6a963a32dac0f934a8443a7cf9075671f7",
+    "size": 1708
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_019.json": {
+    "sha256": "dd1b86b52a51163969aa1cd4655fb22526c18dffbc9819a974f5aad3c2284a6f",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_020.json": {
+    "sha256": "7affccd8fb8f10903c9695e250411683118c746f963d2b7d42e9e69a4f4ab1ed",
+    "size": 1671
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_021.json": {
+    "sha256": "f4dae960eb79038c70e2176abbb4c1fb0fdf6026616b678cdc13fcd1590be438",
+    "size": 1679
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_022.json": {
+    "sha256": "affcf5a32deec4a466472aa684202b95e7857775c9314fa6a3994f5a3ba82ce0",
+    "size": 1695
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_811_023.json": {
+    "sha256": "67cf4249e09eccbdd9a4537aa7b381090edacb0a7f824c3b8029d3932193d3f8",
+    "size": 1694
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_000.json": {
+    "sha256": "d9e1f90f8f2347d5b99624f65359ce6d438dd4afff2094eedde83d4d4acb53aa",
+    "size": 1654
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_001.json": {
+    "sha256": "9824e0913cf124d5e2d8f8cf9ed73c9f8021e2e38faac452002aadcd23f77af3",
+    "size": 1654
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_002.json": {
+    "sha256": "a40ee5f6e522834dc0b0b6a4f3f74a5173e462112a242d9e4b5927658a498f71",
+    "size": 1651
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_003.json": {
+    "sha256": "dc3d65fede927e89421a9a6a49072581fd437825212a3447ed1f5e6deae888f8",
+    "size": 1661
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_004.json": {
+    "sha256": "b9e17a005fe115e6c2a93665c309d02af9b502005b0d18ab5e7ddb9064503d0c",
+    "size": 1701
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_005.json": {
+    "sha256": "298447ca3a4b33cc47c22902f0f1dd6328fff91ff8478a5419cdaab1f4031197",
+    "size": 1701
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_006.json": {
+    "sha256": "19823c6d2a1dbe79b48b33f680e0fbd410b09aaa6d9152e71d715e1fba2d63bf",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_007.json": {
+    "sha256": "62b61e75e697f10a41e9a32b5537555b40a9578842791ddb0d8129e2a6b129b9",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_008.json": {
+    "sha256": "3f9d450e90367df9a7b22b72267587a39e6c5521953f46113a9df72c25cf26e2",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_009.json": {
+    "sha256": "c8479ccc58a5cb52f014e1daf1a014d6a82194310efdb39eac1574056cd04315",
+    "size": 1697
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_010.json": {
+    "sha256": "311b4e5ef8fccb5d913b2f2bc870b1a81ecedb76a1c4278db206e84915af199f",
+    "size": 1656
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_011.json": {
+    "sha256": "3ee70e6655d71efd09338777a26d3d5a4de776469a51a42fe5cce703b360d0b0",
+    "size": 1661
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_012.json": {
+    "sha256": "7bafa2d5e318a2b3de93d8edb3dadddacabf3ec4f762d4169eb9c5e3285a0291",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_013.json": {
+    "sha256": "157ea57291f94ad5a686f6766c1dbbfd379926659d5ef375aea4210a92f428fa",
+    "size": 1694
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_014.json": {
+    "sha256": "179a58c281641e0668b8f20752dee5da1ef4dfd453a796927203e6e02dadaaf6",
+    "size": 1675
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_015.json": {
+    "sha256": "798048b1d2c06743be004214adfff0ba3aecb9277abf6cb470d90d83f1edce44",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_016.json": {
+    "sha256": "b26c4707aaf062b899a76d3b4318363b639f2df3446008c6966707169e38d8b4",
+    "size": 1670
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_017.json": {
+    "sha256": "e43e50e2581f5dd9b93a8a4cfafca3f8d501d93dc46f2678384487eaac9b1d1a",
+    "size": 1678
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_018.json": {
+    "sha256": "99657565acafff79a3a275832d10b767641a049e002b9a666dd4834d2fa11aef",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_019.json": {
+    "sha256": "991567b4457e6bfe904aa043bf47f7908aa3f18cedd4b25cca0c33a10bc0dc7e",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_020.json": {
+    "sha256": "d48a668fb58ba40618dedb0be66da8370108325dbc511014598bec91ac2aae1b",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_021.json": {
+    "sha256": "4b316615cb8cfb1aaa1e8c885a35474f24e20da98eb880f41d4aae226a9e53b9",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_022.json": {
+    "sha256": "f6749425374e1e613f1563d956530e35a95843a3c413d09a97c65306144a47ea",
+    "size": 1675
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_812_023.json": {
+    "sha256": "64f82666014ed1bbbe345ed2231fda708776475d816d131e74840e606af138a5",
+    "size": 1672
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_000.json": {
+    "sha256": "1b59752e0c79f716fa473a904b8daf5b049e64ab9f7fdd042afd57455179d7eb",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_001.json": {
+    "sha256": "01b9b11e7df1b453fadc96eecb0963f76a0c2d7513d926d50396e281accd8447",
+    "size": 1657
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_002.json": {
+    "sha256": "c9206e5f28fd780caed6ed57472f7c0941fd60648b2c45a036311e49c59e0948",
+    "size": 1696
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_003.json": {
+    "sha256": "2cba36fd153800c12d5f20c5b8993cc031b99d10c1c309ec81f31053ae295007",
+    "size": 1690
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_004.json": {
+    "sha256": "77fbc1901c0550d220772f07048f58bec3852f400e868843f366b55b61bcc532",
+    "size": 1684
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_005.json": {
+    "sha256": "786bcd65877b112debf2cf1fce5019a3ab116c93cf20df68729a00b298d4f4d9",
+    "size": 1700
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_006.json": {
+    "sha256": "35d299092e04c84dd8414ba8e7f056faa0c549c7b81ee22cfef53d69390cfae1",
+    "size": 1652
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_007.json": {
+    "sha256": "66924ad46a07983ab035685dcb05b5df5e089cce3e2c330d8949a68f10c4740e",
+    "size": 1708
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_008.json": {
+    "sha256": "47017ce0c5ebae8de4f6a037ecba6decc1f9a0ecd7c7ada1968be25807832387",
+    "size": 1656
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_009.json": {
+    "sha256": "271baeb19978c10b769c212fa3e400d164fbe0c149a7281848a70f09043c839f",
+    "size": 1686
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_010.json": {
+    "sha256": "b19f8217ac1e4aa7eecf457f8f1ffce34a21e380e039066160d1b46b953eb63e",
+    "size": 1694
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_011.json": {
+    "sha256": "0c2ef9e8d7ca29a9c52b4418825cf6b2d408006abbcae8f661615a833d14778d",
+    "size": 1700
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_012.json": {
+    "sha256": "2b3e6875142c439dbd34752042ce2cee80408a6136eaedb9e48ba17f131c59d0",
+    "size": 1682
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_013.json": {
+    "sha256": "a3c26b65fd3e88b3faded0d08bf2c1b366f0d12a0088e7a19be73398561042dc",
+    "size": 1659
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_014.json": {
+    "sha256": "3930bd4bf209502931491b35bbeb44b6aefa411c861ab574aeeaaca08d249f53",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_015.json": {
+    "sha256": "d53506815457674b0be6fda30843c8cba746c09a89bc1fe347124145d8c0e981",
+    "size": 1703
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_016.json": {
+    "sha256": "fcf8aceaf28e7c27a5b95b228deaa4b51f09e23e4b18dc06b62203ea7de189e6",
+    "size": 1673
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_017.json": {
+    "sha256": "c35f8962a87b5b50eae3044cbb83f24e962074f01ef547674329033c80e3a2bf",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_018.json": {
+    "sha256": "5c6a90e4ad8bcbdfe239e4b1099ece479de5847b9212e9be40a312ef8b05d60f",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_019.json": {
+    "sha256": "289ec76dc0fbdcca25e43f4f5a5d82d340bbdcdbb9dbed610fc5da4ac684faf0",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_020.json": {
+    "sha256": "cde5a75ffc5b94c2efb9e11b9e7be790c5d2be2d447820b34359b5f27063501c",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_021.json": {
+    "sha256": "24e4b166e461fd95b85ae4cfa6cc165f158168f0b130ce96d3bde15b0644d24d",
+    "size": 1667
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_022.json": {
+    "sha256": "f9533006afeb6d765ff614eba76e20da17fdaf1717f7bda5957a666c469e1501",
+    "size": 1699
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/partials/typed_recombination_814_023.json": {
+    "sha256": "4acf551e49b2e93f0e3fa3ffea2575416a430502bacbfd0aa2e271d696a49c4b",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/typed_recombination_811.json": {
+    "sha256": "98051cdee643c8d79dc9f1b5b8936f896693f315aafb90bcf6f3da806c69d80f",
+    "size": 49511
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/typed_recombination_812.json": {
+    "sha256": "e5b03f957a5dc5b7e857c532af2f3455f9c815092905926c44f25eada01ef940",
+    "size": 49504
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/results/typed_recombination_814.json": {
+    "sha256": "a1e9698177673be88b2889a8938e9bd1e6e8acca12466b218443973cd92013d3",
+    "size": 49544
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F24/upstream_NC4.zip": {
+    "sha256": "3d108ecdc71fb387c996957fbfdc075744f7e0146c862779000b7eb5baa45cee",
+    "size": 93936451
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/code/hybrid_f25.py": {
+    "sha256": "218347152abe40ebb52701e2c0c34aa9705df9154f6c5566ce00b8136b88f0da",
+    "size": 5477
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/code/run_all.sh": {
+    "sha256": "8b31dd461be2df7afb371c9229dc3383d224a18f9dcee57a020022b4628c43be",
+    "size": 329
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/configs/PROTOCOL_FROZEN.json": {
+    "sha256": "310bff075f3b8d6842389a46d7d3833381791411029ccb052ea45a3c1f34e41e",
+    "size": 2299
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/configs/PROTOCOL_SHA256.txt": {
+    "sha256": "956d3a2f642b348ab4958c5067dc9c88c8a6358e630b039c6bd9604264a13bc8",
+    "size": 65
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/F25_811.json": {
+    "sha256": "d92ac6635665561cef4c37d37ff797cc22a76c096f5ffac31c95b78425c5e3f4",
+    "size": 65239
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/F25_812.json": {
+    "sha256": "fcb2b7069a949bb8cfa53132f0783a5861555db0ad78aa5f746ae4cbc35f9e88",
+    "size": 65356
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/F25_814.json": {
+    "sha256": "fc7ef8133c31bd3b25f0dc4c8600282af9b273a0a1c90954c6ecb882ac546102",
+    "size": 65016
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/RUN_ALL.log": {
+    "sha256": "e9f2914deab2ab229771422e285bf9a2f321c080c9ff92e572cf70e842ab2b92",
+    "size": 2898
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/SUMMARY.json": {
+    "sha256": "8d8a0ba0eb5f61c3858c7a09ecb3436d14103ba8368c31c1ec8a5d1385c2a32b",
+    "size": 2054
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_000.json": {
+    "sha256": "97dd1d29a300ae30e5ffc88b0c8b448981338bcc2c1012aaa958514bb13f4276",
+    "size": 1692
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_001.json": {
+    "sha256": "f541763f61213a059466ca6e979d3ec0f3e47474ca10cfd6d334d2065bc14422",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_002.json": {
+    "sha256": "ce83d1ee6bf4649e8774b44d0411dfe61a020ac8a64137eab556f8289ae542e6",
+    "size": 1668
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_003.json": {
+    "sha256": "29f0d82525d0d663774b55270abd9333a627c86fd698df95794f758028839933",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_004.json": {
+    "sha256": "14fd3a3f051109e04e79df343a497701bd2f93851d0c43607d5e467e5b159e3a",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_005.json": {
+    "sha256": "039b58c42fda656b4a065616525634ae2b578c7cf2d7a0fe03f5481b0a41f8fe",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_006.json": {
+    "sha256": "12d21ef402899fdaa94147939d21d16d5c32e92655df81d14244419bdc2d3fab",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_007.json": {
+    "sha256": "503a1a459a8bdfbb818ca5413589bfff7698b8bf577941ff01e8a9c81c3cf74f",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_008.json": {
+    "sha256": "68def63cef1b7cdcfce8b2dc1f77420b4e459ffeda8add96c3d3c6769bc646cb",
+    "size": 1689
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_009.json": {
+    "sha256": "05eea9b7a5496b86e2db04660af002d32504025be9672edaa9681514aecf6cff",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_010.json": {
+    "sha256": "e75b7500455203f11a1018624efe67acd0526a5b882460a449d857518300f1c8",
+    "size": 1688
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_011.json": {
+    "sha256": "9c25ebd5391f763e3bdf6f8de7d26cb9e9917173dae916d61cafe30a5d7da7ad",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_012.json": {
+    "sha256": "cfc66a154da62f8a4cde52c17d5ec182c47009fc5ffd74077e4c769933bcb240",
+    "size": 1679
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_013.json": {
+    "sha256": "48c0a3f99cc65a4a5e195c1750a74db5605a8fd2ab510e3a28d222c0c9371fad",
+    "size": 1667
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_014.json": {
+    "sha256": "381eff62cb8db5884d9d2a3c989f422a794f8a8004256c42ed5f82bf4e9d61b3",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_015.json": {
+    "sha256": "db2fa44c577b2aea0ef9155424ae60157c24c5f55527f163284e2e08860efbe0",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_016.json": {
+    "sha256": "e919c55fea31f107de6930e6cc63a2811f36580f54b7bff07aa9600b78a40f8a",
+    "size": 1682
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_017.json": {
+    "sha256": "0708a787dbb51366f96efbc857817b5094b3bd9312a89c72ec70ba2f41a8e5ce",
+    "size": 1668
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_018.json": {
+    "sha256": "2bb9a12956ba8737515a8abf94d7e47bbe8a60fda5abbe81ffbd6ae091a6d787",
+    "size": 1666
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_019.json": {
+    "sha256": "840d57e9c4bddef69368ea1ac0a52471916c4ae4ba30f21d0fc7bcf772a98e8a",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_020.json": {
+    "sha256": "795e08da4e061cb9f7215cf0d07aacb22390a4204054516010b5ad24ff4c5bf7",
+    "size": 1691
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_021.json": {
+    "sha256": "ae2896dd2bcd18cf2a79800f1bbc28fbc8f5f424672cb6d690ff5e141187d736",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_022.json": {
+    "sha256": "ee2f449945afa571c9bcb8934b98167879d2ca4ed8111679c243da771b18d898",
+    "size": 1670
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_023.json": {
+    "sha256": "b9ad20ef626fe52552de4cc7630cb2c93518ccb9dfbb312eb46e50832d32bf8e",
+    "size": 1673
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_024.json": {
+    "sha256": "d27afd690e4386ed80fd74733d0841719eb29ef6417a182a974f6a38f316195b",
+    "size": 1685
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_025.json": {
+    "sha256": "6a537b9a1ee620b1d194b249f3dd8f1f4fa03daccd9a7b820b609743a89e7443",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_026.json": {
+    "sha256": "d3c0535dbb1d5efdbb5dddab788b6b23df9f2a65f0ba738e152b625df6a70cfe",
+    "size": 1682
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_027.json": {
+    "sha256": "c2000888b76b18ae2d19e810d6bff96832bb84534bd9f6d38150312984e781cd",
+    "size": 1655
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_028.json": {
+    "sha256": "746e129779821c3561b1ed618af74196421a58a35a074d94186f2fd74267ae17",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_029.json": {
+    "sha256": "e25a67366a1853366657e9d6c26e673f939599feae824d902540f350e326938d",
+    "size": 1666
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_030.json": {
+    "sha256": "f61659a004cdb8fbbd5cf24656df416b4392a0007123329991a8986e29b47d2c",
+    "size": 1697
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/811_031.json": {
+    "sha256": "d240d4d2a2cff955229e236bba43c6854394eb204049ebe817da0a846c55e23c",
+    "size": 1667
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_000.json": {
+    "sha256": "0c0d363086b147b7675ca46933a15b352b4dac35932c9de5759a1743cff654b7",
+    "size": 1654
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_001.json": {
+    "sha256": "3c38bb7281a10ff66dfc82c09cdf3a240186e01ba7dbcafb5416333128df14d6",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_002.json": {
+    "sha256": "9f9ed97dd8885abc529f3a354dc98130409af8e37fb9cabbcdc26679c9e83813",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_003.json": {
+    "sha256": "542991e13e8d266634b917a14931491dbdf4b6367a7f4be6eb4407e03681ca7f",
+    "size": 1675
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_004.json": {
+    "sha256": "c994e0eef44fcd0d88d39aed965394d4e4eb8c7a912e59d9ddf03963cce9ede5",
+    "size": 1693
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_005.json": {
+    "sha256": "f6595b672ddff367976f1f57c7ed14e0bd125f5c9409aafa5d7a4efe6bf99e14",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_006.json": {
+    "sha256": "8395ecf6eabf7e8e1e103bb7a1f908f88a7e8487b7ee578b95004cb4cadf56f2",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_007.json": {
+    "sha256": "9ccdabf22817cdbd202eedd773d5c61b07b16428437d2975d22011864ace2afe",
+    "size": 1684
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_008.json": {
+    "sha256": "a347285c862f05651b32e3d8de6ff18c84538377786d6e042e006b1c1abe8c3b",
+    "size": 1673
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_009.json": {
+    "sha256": "62af7204067f9c4ac7f0cff45735e0cd62d4213de6ff092588452cc9eb2f8ccd",
+    "size": 1669
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_010.json": {
+    "sha256": "14ac859f6d215db68e178c69b7fa3175928fc9bf3ef67ca00ab11b21b9653ac8",
+    "size": 1668
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_011.json": {
+    "sha256": "8a5c0ca3c9c416c649fdbf49abe0c428986ba6209dd816fa3200e8168fe3c638",
+    "size": 1679
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_012.json": {
+    "sha256": "48439611606bc2fa8f66d25400f4eb290b35549060e4663bf248a1fb0f4b7415",
+    "size": 1679
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_013.json": {
+    "sha256": "77eeda7f3d439c4e7ddf63080e75e500900c4cb577b520dd839990767edf8a12",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_014.json": {
+    "sha256": "85dfd34c939fb57124823a35e008346ac792a1dfdc992ca7c6416c66e03167a1",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_015.json": {
+    "sha256": "680e80f3fed85056c5b04f22ec9c577c8c8278c99be5982bdbbeb0fea61472fa",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_016.json": {
+    "sha256": "e1645051c2d1ed9720dcc8ab882438a5074af74b1e0bcdbf53c80126bd1de72d",
+    "size": 1692
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_017.json": {
+    "sha256": "1e47bcaa20dbc1b7196c64dd65f47a6711bfdbc077fc12f547f8921ba0de76f4",
+    "size": 1666
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_018.json": {
+    "sha256": "e4081d55dac7a863d3ff0853f3c51550dc1edd3f1b55bb2ae8dcab212b57dfab",
+    "size": 1660
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_019.json": {
+    "sha256": "ea426db46cca7fea2bb092388e59e239a06c05a40f04eab241edf19866cfdac7",
+    "size": 1684
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_020.json": {
+    "sha256": "1ea37be9422436baee03ffc384155c0dd88d4ee8e98ab588b26cb9df2cc980fa",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_021.json": {
+    "sha256": "3c93f761b2e4f9cf635dab5095dfd3f18941e771b51dc7e98a90fd365dcd1cc5",
+    "size": 1659
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_022.json": {
+    "sha256": "a50c0517ff976574088cb14f83060615bd956afca1896ca87cb98c1b87d546f2",
+    "size": 1669
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_023.json": {
+    "sha256": "69ec7ec9c1529514347224999d1e08f2ecd9a49d3dce5d08adb073d156a88577",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_024.json": {
+    "sha256": "f42296e8bf1b9a81a920b94ac3227533b5334c78760fde444207445cfcefdbfa",
+    "size": 1689
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_025.json": {
+    "sha256": "e2db3cec1faa514f0aa931dad8f871c7a36da8e3c0f4a3e0ba72f4133f9ffc99",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_026.json": {
+    "sha256": "eb6a97dc4db5033dda27b5d17b5055584737f5fa18ba99ad09662fbeb8e05a29",
+    "size": 1655
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_027.json": {
+    "sha256": "0ad9d6943961bab132084507387ce7c1f7e69730a01ffc6ee1edb9d46449c1d4",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_028.json": {
+    "sha256": "e88dd9c59ed5f1c1642cb0f665b3c284c6debd01fedfe9f3f7fbb93833709c05",
+    "size": 1669
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_029.json": {
+    "sha256": "e2ef24b8d04e0f2543911aa0d40949afa63dcc55e32dec665172c4fa7ea5b6ef",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_030.json": {
+    "sha256": "b1972d11cf3dd986b6a6160961dcb246312332cb06c869649b570e62367a0659",
+    "size": 1685
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/812_031.json": {
+    "sha256": "77e8bc92e42f805e1ec4745b315030b63354858a0489576022485aeb2c9132bf",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_000.json": {
+    "sha256": "7cd3bae0257a43ccf31f32f7f480dff6800cda021b6290495e01a16352bf6e4f",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_001.json": {
+    "sha256": "b55b217ca0a43506f4743930790e37e4e7f728c53c0abe0421b125be08c9bdbd",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_002.json": {
+    "sha256": "ec8fd9e9cc5aa7f9ea38963e8e228e1019af833d2357b8dd53b87fd7fb677f1a",
+    "size": 1680
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_003.json": {
+    "sha256": "d1af534a4886fc40e54d82a049b2c139318c574dffa188f192dffbc3cfcd4c87",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_004.json": {
+    "sha256": "9d4dd46d2ca01548cb575fa14250ec58bd14e1a718e0e9f27b5b1423304d9d2c",
+    "size": 1656
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_005.json": {
+    "sha256": "f4a0b49b162f3d2f628055c0d9e866478e8624dcafec98dac8c7da3bb54b3175",
+    "size": 1673
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_006.json": {
+    "sha256": "9e14e300dd5643401fe365bb77f2f42be9bf7a007a6785ecc4c48e90f2af6ac1",
+    "size": 1658
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_007.json": {
+    "sha256": "1aaca2e4f48343a3b02a02e68cb79f5923cb286c3ee27d9c0f889afa2ff86edf",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_008.json": {
+    "sha256": "5ccf9a2d1070d6068687575e770cf688b142d400214d7aac96f6c85ac53fd87a",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_009.json": {
+    "sha256": "a561cf4a842fa516746b5e44af122ab18558840cf4dc86e90a890f87ce9ef2d8",
+    "size": 1651
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_010.json": {
+    "sha256": "c8c28c5b5e4578b5b44c6aef6aa504c21b64d1a8fa6a2c693f825deced18db27",
+    "size": 1662
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_011.json": {
+    "sha256": "9e2f76ef0722790a5e0162f46bd9f0cb847abc70e89ae5c83fab2571873de91c",
+    "size": 1677
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_012.json": {
+    "sha256": "09a9e354e721bd3070151b54403812cd5fe74afb20e71deb42304eee0d9474d6",
+    "size": 1674
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_013.json": {
+    "sha256": "a27a4ae8e86029e042f9c7d55bc51120eceaeba45aa32ca715918807409deee8",
+    "size": 1668
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_014.json": {
+    "sha256": "2c6bf1f7852542982867d6f83c6100fbce670c00f36ed3349512f39e0cc5ef64",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_015.json": {
+    "sha256": "7f4de741eb0a261f5c7b06edecaf4f51a5f0d71910179644929f04b1eeb29bf0",
+    "size": 1670
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_016.json": {
+    "sha256": "23d73bc9d38cd82c63c1a8bf584d01eff96e8c81bb39b0aa8a31889c4ba30eb5",
+    "size": 1670
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_017.json": {
+    "sha256": "c933da8679be314e311de74b8916e1a4e09e641d27deda6891bb5d8f8ce5b6ea",
+    "size": 1681
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_018.json": {
+    "sha256": "dfae8c210a1fb97a8dbbb405a08e9ddfef883da671b31f6ac0d2a30dc447ef5c",
+    "size": 1659
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_019.json": {
+    "sha256": "89617f1281d48ea333728b35be99437928f28756f9ca72a42f6a9bd61c3be3c8",
+    "size": 1672
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_020.json": {
+    "sha256": "edcc73697abb9c882ed43e7874493ec5cdd99f130379fcc474b5ed6b9c17bb3c",
+    "size": 1669
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_021.json": {
+    "sha256": "a8a333d191ba12b0390773fbed1ff526df979ec51225d15208e30b5d61a8fe8d",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_022.json": {
+    "sha256": "7876146c041adfbf745d41231d92a0e1a6b08d2e1655d951e2e9794042d09b4f",
+    "size": 1670
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_023.json": {
+    "sha256": "2018f050b47d62d5c1054a2dd942bbe33db9a89a9a1b20ef980079e9da6f72d2",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_024.json": {
+    "sha256": "571aed01e1bcfdfc74da91805c0f9f9d6baa780c05e983ab5101faf0d208e73a",
+    "size": 1659
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_025.json": {
+    "sha256": "e920bc1e29faebedda81aa9fad7e73d8731a2a84c2cda354a4542e08b2f271af",
+    "size": 1663
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_026.json": {
+    "sha256": "707e5131d75140bc8ea764f3401c8ca606565941e749ea6f161465991db55580",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_027.json": {
+    "sha256": "a4553dc691e09e4a9ab4b98005921bb5ef4eb90c37c7f24baad3b6874aa9d908",
+    "size": 1676
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_028.json": {
+    "sha256": "e91585b48f0ff458b498abdc38a968c093a1fba1d9afb463f123c5ac2e87f4e7",
+    "size": 1667
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_029.json": {
+    "sha256": "c288ed567fc3ffdbdc7cc177d84a3f99badecb40e8e30738450a243e57fe3260",
+    "size": 1665
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_030.json": {
+    "sha256": "da43ec0b199554e9aea4f6bc5fed8094077beb7bafed2108cb682e657d355c79",
+    "size": 1664
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/TWM_ORION_F25/results/partials/814_031.json": {
+    "sha256": "273a54625b5330be0a4232fa8b7eaa17e3b7817f56e9867bf2cccefe3b76d91e",
+    "size": 1683
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/docs/DECISION_RU.md": {
+    "sha256": "8a8dd7e53e91c6eb91ba71368444ac425734ee3f17a3468c49dfa12593ec2a59",
+    "size": 1472
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/docs/HISTORY_APPEND_RU.md": {
+    "sha256": "077818cb29a65a3a0b565f8c5c57c446e2a47d3dfe978be18e592d324b4d5fe9",
+    "size": 1685
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/docs/PLAIN_LANGUAGE_RU.md": {
+    "sha256": "abfb87d82c4842e7c157fcba8aa6fd1f66ffc80b4a5409d11121bccdd82fe6a7",
+    "size": 3245
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/docs/TECHNICAL_REPORT_RU.md": {
+    "sha256": "1a55d76ea8a0b0e1ae1749dc2d8e819cd28c7256cff29dc3987dbd09343af83d",
+    "size": 10152
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/package_release.py": {
+    "sha256": "77de515eedddfb563d55a4389aea01f73c38f38411086b17e7227fde829b8ea3",
+    "size": 1143
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/verify_release.py": {
+    "sha256": "670f0ccedf581f0da0854ce9f745d9313510bd51dc21e3fcec3bc672db3dc414",
+    "size": 2875
+  },
+  "research/TWM_ORION_F24_F25_RESEARCH_CYCLE/MANIFEST_SHA256.txt": {
+    "sha256": "de8c3da06a1b729f935b56ea647b669eb8100852c8f1a40199d8b0f8c365178a",
+    "size": 32289
+  }
+}

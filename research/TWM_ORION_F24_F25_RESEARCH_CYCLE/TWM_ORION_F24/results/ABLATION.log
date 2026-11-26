@@ -1,0 +1,4 @@
+ABLATION SEED 811 complete 4.9 seconds
+ABLATION SEED 812 complete 9.8 seconds
+ABLATION SEED 814 complete 15.0 seconds
+ABLATION FINISHED {'F23_true_support': {'H90': 36, 'mean_max_error': 0.008553206196261777}, 'F23_wrong_support': {'H90': 1, 'mean_max_error': 0.9722222222222222}, 'F22_true_support': {'H90': 27, 'mean_max_error': 0.04129690511359109}} {'avg_accepted': 192.27777777777777, 'avg_changed_ticks': 72.58333333333333}

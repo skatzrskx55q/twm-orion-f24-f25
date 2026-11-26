@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-06",
+  "qa_kind": "independent clean extraction of packaged ZIP, not a full 240-episode replay",
+  "zip_testzip": "PASS",
+  "sha256_manifest_checked": "PASS",
+  "clean_replay": {
+    "mixed_OOD_seed_811_episode_0": "exact JSON row match",
+    "typed_recombination_seed_812_episode_1": "exact JSON row match",
+    "informative_high_amplitude_seed_814_episode_2": "exact JSON row match"
+  },
+  "tests": [
+    "models loaded from nested original NC4 ZIP and F23 weights",
+    "six-node typed binding to continuous graph action",
+    "finite predictions",
+    "causal support permutation invariance",
+    "no reference_transition in scorer / mapping",
+    "original formal negative gates retained"
+  ],
+  "support_ablation": "36 source cases captured and checksummed, not all replayed during clean QA",
+  "historical_parent": "NC4 nested original archive SHA256 3d108ecdc71fb387c996957fbfdc075744f7e0146c862779000b7eb5baa45cee",
+  "accepted_new_official_baseline": false,
+  "scientific_result": "Strong F25 coupled H90 gain but typed recombination nonregression gate failed"
+}

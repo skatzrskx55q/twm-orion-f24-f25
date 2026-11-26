@@ -1,0 +1,101 @@
+{
+  "project": "TWM ORION",
+  "stage": "F24-hybrid-composition",
+  "status": "FROZEN_BEFORE_NEW_EXAM",
+  "parent_baselines": {
+    "typed": "TWM ORION NC4",
+    "continuous": "TWM ORION F23 AdaptiveOddLink"
+  },
+  "no_training": true,
+  "models": [
+    "NC3+F22",
+    "NC3+F23",
+    "NC4+F22",
+    "NC4+F23"
+  ],
+  "typed_checkpoint_seeds": [
+    811,
+    812,
+    814
+  ],
+  "continuous_checkpoint_map": {
+    "811": 1701,
+    "812": 1703,
+    "814": 1701
+  },
+  "teacher_continuous_unseen_functions": [
+    "arctan_response",
+    "erf_response",
+    "cubic_response"
+  ],
+  "teacher_continuous_laws": "F21 held-out sign-combinations; not exposed to models",
+  "graph_cycle": [
+    "complete6",
+    "alternating_bipartite",
+    "wheel6",
+    "ladder",
+    "triadbridge"
+  ],
+  "suites": {
+    "mixed_OOD": {
+      "base": 927410000,
+      "episodes_per_seed": 24,
+      "amounts": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "original"
+      ]
+    },
+    "typed_recombination": {
+      "base": 947410000,
+      "episodes_per_seed": 24,
+      "amounts": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "schedules": [
+        "standard",
+        "scrambled_ood",
+        "alternate",
+        "blockmix"
+      ],
+      "profiles": [
+        "balanced",
+        "consume_bias",
+        "produce_bias",
+        "heldout_pattern"
+      ]
+    }
+  },
+  "horizon": 90,
+  "continuous_tolerance_max_absolute": 0.05,
+  "continuous_secondary_tolerance": 0.02,
+  "coupling": "Each successfully executed typed binding (source,destination) triggers one normalized graph edge action; continuous graph next state is predicted from its own prior state and F23 support; actions use selected candidate, never gold.",
+  "coupling_mode": "typed_to_continuous only; does not demonstrate bidirectional cross-modal causal learning",
+  "teacher_for": "offline generation of reference typed and continuous trajectories + support observations + scoring only",
+  "inference": [
+    "frozen NC3 or NC4 score over 16 masks",
+    "neutral typed executor",
+    "frozen F22/F23 continuous response inferred from observed transitions",
+    "no oracle state recovery"
+  ],
+  "acceptance": {
+    "primary": "NC4+F23 joint H90 improves at least 10 percentage points over NC3+F23 on mixed_OOD, and improves at least 10 points over NC4+F22.",
+    "secondary": "NC4+F23 joint H90 does not decrease on typed_recombination vs NC3+F23 and NC4+F22; all suites nonvacuous, >=20 mean accepted typed actions/episode and >=10 active continuous steps/episode.",
+    "qualification": "Even if passed, this is accepted integration F24, NOT NC5: NC4+F23 remains two frozen specialized modules; no bidirectional law discovery, variable nodes or new predicates."
+  },
+  "new_seeds_and_suites_not_in_prior_release": true,
+  "no_hyperparameter_selection_on_new_exam": true
+}

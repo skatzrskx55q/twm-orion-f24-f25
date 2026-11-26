@@ -1,0 +1,888 @@
+{
+  "protocol_sha256": "e497c6606b748d1d63c3a32c109d916ef15e0c6077ff9293bdb5827da2ff533c",
+  "n": 36,
+  "metrics": {
+    "F23_true_support": {
+      "H90": 36,
+      "mean_max_error": 0.008553206196261777
+    },
+    "F23_wrong_support": {
+      "H90": 1,
+      "mean_max_error": 0.9722222222222222
+    },
+    "F22_true_support": {
+      "H90": 27,
+      "mean_max_error": 0.04129690511359109
+    }
+  },
+  "rows": [
+    {
+      "ws": 982970031,
+      "seed": 811,
+      "episode": 0,
+      "graph": "alternating_bipartite",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 101,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.005292031913995743,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.00990670919418335
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982970704,
+      "seed": 811,
+      "episode": 1,
+      "graph": "wheel6",
+      "family": "cubic_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.03938615322113037,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.024587690830230713
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982971377,
+      "seed": 811,
+      "episode": 2,
+      "graph": "ladder",
+      "family": "arctan_response",
+      "changed_ticks": 88,
+      "teacher_accepted": 284,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.00321805477142334,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.035916268825531006
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982972050,
+      "seed": 811,
+      "episode": 3,
+      "graph": "triadbridge",
+      "family": "erf_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.004730392247438431,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.014707792550325394
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982972723,
+      "seed": 811,
+      "episode": 4,
+      "graph": "complete6",
+      "family": "cubic_response",
+      "changed_ticks": 60,
+      "teacher_accepted": 65,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0034516416490077972,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.03629225119948387
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982973396,
+      "seed": 811,
+      "episode": 5,
+      "graph": "alternating_bipartite",
+      "family": "arctan_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": 61
+      },
+      "max_error": {
+        "F23_true_support": 0.015385627746582031,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.07947516441345215
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 982974069,
+      "seed": 811,
+      "episode": 6,
+      "graph": "wheel6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 278,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0036353468894958496,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.011544644832611084
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982974742,
+      "seed": 811,
+      "episode": 7,
+      "graph": "ladder",
+      "family": "cubic_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 8,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.00859224796295166,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.02980947494506836
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982975415,
+      "seed": 811,
+      "episode": 8,
+      "graph": "triadbridge",
+      "family": "arctan_response",
+      "changed_ticks": 30,
+      "teacher_accepted": 30,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 16,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.002375662326812744,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.04287827014923096
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982976088,
+      "seed": 811,
+      "episode": 9,
+      "graph": "complete6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.005791578441858292,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.038149893283843994
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982976761,
+      "seed": 811,
+      "episode": 10,
+      "graph": "alternating_bipartite",
+      "family": "cubic_response",
+      "changed_ticks": 89,
+      "teacher_accepted": 254,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": 23
+      },
+      "max_error": {
+        "F23_true_support": 0.0035876035690307617,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.08150464296340942
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 982977434,
+      "seed": 811,
+      "episode": 11,
+      "graph": "wheel6",
+      "family": "arctan_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": 25
+      },
+      "max_error": {
+        "F23_true_support": 0.01747475378215313,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.08982281386852264
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 982983052,
+      "seed": 812,
+      "episode": 0,
+      "graph": "wheel6",
+      "family": "cubic_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": 28
+      },
+      "max_error": {
+        "F23_true_support": 0.018153011798858643,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.06617182493209839
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 982983725,
+      "seed": 812,
+      "episode": 1,
+      "graph": "ladder",
+      "family": "arctan_response",
+      "changed_ticks": 88,
+      "teacher_accepted": 282,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.005459396168589592,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.037389565259218216
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982984398,
+      "seed": 812,
+      "episode": 2,
+      "graph": "triadbridge",
+      "family": "erf_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 118,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 4,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.004051566123962402,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.011307299137115479
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982985071,
+      "seed": 812,
+      "episode": 3,
+      "graph": "complete6",
+      "family": "cubic_response",
+      "changed_ticks": 66,
+      "teacher_accepted": 97,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.001958496868610382,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.03710831701755524
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982985744,
+      "seed": 812,
+      "episode": 4,
+      "graph": "alternating_bipartite",
+      "family": "arctan_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": 40
+      },
+      "max_error": {
+        "F23_true_support": 0.018576860427856445,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.0805007815361023
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 982986417,
+      "seed": 812,
+      "episode": 5,
+      "graph": "wheel6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 260,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0032506734132766724,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.019361864775419235
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982987090,
+      "seed": 812,
+      "episode": 6,
+      "graph": "ladder",
+      "family": "cubic_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 5,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.011111769825220108,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.04347158968448639
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982987763,
+      "seed": 812,
+      "episode": 7,
+      "graph": "triadbridge",
+      "family": "arctan_response",
+      "changed_ticks": 0,
+      "teacher_accepted": 0,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": null,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0,
+        "F23_wrong_support": 0.0,
+        "F22_true_support": 0.0
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 1,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982988436,
+      "seed": 812,
+      "episode": 8,
+      "graph": "complete6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0032241884618997574,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.009559812024235725
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982989109,
+      "seed": 812,
+      "episode": 9,
+      "graph": "alternating_bipartite",
+      "family": "cubic_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 274,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.005611252039670944,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.04249107837677002
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982989782,
+      "seed": 812,
+      "episode": 10,
+      "graph": "wheel6",
+      "family": "arctan_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 4,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.020600616931915283,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.047893524169921875
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 982990455,
+      "seed": 812,
+      "episode": 11,
+      "graph": "ladder",
+      "family": "erf_response",
+      "changed_ticks": 35,
+      "teacher_accepted": 70,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0016782879829406738,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.011320382356643677
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983009094,
+      "seed": 814,
+      "episode": 0,
+      "graph": "triadbridge",
+      "family": "erf_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 147,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 4,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0033104419708251953,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.025730561465024948
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983009767,
+      "seed": 814,
+      "episode": 1,
+      "graph": "complete6",
+      "family": "cubic_response",
+      "changed_ticks": 66,
+      "teacher_accepted": 96,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.004373874515295029,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.0369611531496048
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983010440,
+      "seed": 814,
+      "episode": 2,
+      "graph": "alternating_bipartite",
+      "family": "arctan_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": 27
+      },
+      "max_error": {
+        "F23_true_support": 0.024307701736688614,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.05735480785369873
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 983011113,
+      "seed": 814,
+      "episode": 3,
+      "graph": "wheel6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 276,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0028902068734169006,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.012232514098286629
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983011786,
+      "seed": 814,
+      "episode": 4,
+      "graph": "ladder",
+      "family": "cubic_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.01104801893234253,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.04987156391143799
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983012459,
+      "seed": 814,
+      "episode": 5,
+      "graph": "triadbridge",
+      "family": "arctan_response",
+      "changed_ticks": 60,
+      "teacher_accepted": 65,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": 46
+      },
+      "max_error": {
+        "F23_true_support": 0.010761141777038574,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.07268381118774414
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 983013132,
+      "seed": 814,
+      "episode": 6,
+      "graph": "complete6",
+      "family": "erf_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 3,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.00438302755355835,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.01033085584640503
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983013805,
+      "seed": 814,
+      "episode": 7,
+      "graph": "alternating_bipartite",
+      "family": "cubic_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 259,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": 42
+      },
+      "max_error": {
+        "F23_true_support": 0.003916040062904358,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.1415550410747528
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 983014478,
+      "seed": 814,
+      "episode": 8,
+      "graph": "wheel6",
+      "family": "arctan_response",
+      "changed_ticks": 59,
+      "teacher_accepted": 177,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 5,
+        "F22_true_support": 26
+      },
+      "max_error": {
+        "F23_true_support": 0.014689745381474495,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.09621250629425049
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 0
+      }
+    },
+    {
+      "ws": 983015151,
+      "seed": 814,
+      "episode": 9,
+      "graph": "ladder",
+      "family": "erf_response",
+      "changed_ticks": 60,
+      "teacher_accepted": 101,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 1,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.0021743178367614746,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.010956525802612305
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983015824,
+      "seed": 814,
+      "episode": 10,
+      "graph": "triadbridge",
+      "family": "cubic_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 262,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 4,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.012207482010126114,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.027021199464797974
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    },
+    {
+      "ws": 983016497,
+      "seed": 814,
+      "episode": 11,
+      "graph": "complete6",
+      "family": "arctan_response",
+      "changed_ticks": 90,
+      "teacher_accepted": 268,
+      "first_error": {
+        "F23_true_support": null,
+        "F23_wrong_support": 2,
+        "F22_true_support": null
+      },
+      "max_error": {
+        "F23_true_support": 0.007256209850311279,
+        "F23_wrong_support": 1.0,
+        "F22_true_support": 0.04460638761520386
+      },
+      "H90": {
+        "F23_true_support": 1,
+        "F23_wrong_support": 0,
+        "F22_true_support": 1
+      }
+    }
+  ],
+  "teacher_activity": {
+    "avg_accepted": 192.27777777777777,
+    "avg_changed_ticks": 72.58333333333333
+  }
+}

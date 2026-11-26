@@ -1,0 +1,51 @@
+TESTS PASSED: exact shared-node binding, finite, support permutation invariant, inference isolation
+START mixed_OOD 811 2026-11-06T05:08:30
+F24 811 mixed_OOD 4 / 24 sec 8.6
+F24 811 mixed_OOD 8 / 24 sec 15.4
+F24 811 mixed_OOD 12 / 24 sec 23.3
+F24 811 mixed_OOD 16 / 24 sec 30.2
+F24 811 mixed_OOD 20 / 24 sec 37.4
+F24 811 mixed_OOD 24 / 24 sec 45.6
+DONE 811 mixed_OOD {'n': 24, 'teacher': {'mean_changed_ticks': 72.33, 'mean_accepted_actions': 191.92, 'mean_continuous_active_ticks': 72.75, 'mean_continuous_changed_ticks': 67.17, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 15, 'numeric_first': 3}, 'NC4': {'H90': 19, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 24, 'H16': 18, 'H90': 9, 'error_types': {'typed_or_causal': 6, 'continuous': 7, 'typed_numeric': 2}}, 'NC3+F23': {'H4': 24, 'H16': 18, 'H90': 15, 'error_types': {'typed_or_causal': 6, 'typed_numeric': 3}}, 'NC4+F22': {'H4': 24, 'H16': 21, 'H90': 13, 'error_types': {'typed_or_causal': 4, 'continuous': 7}}, 'NC4+F23': {'H4': 24, 'H16': 21, 'H90': 19, 'error_types': {'typed_or_causal': 5}}}, 'oracle_action_continuous': {'F23': {'H90': 24}, 'F22': {'H90': 16}}}
+START mixed_OOD 812 2026-11-06T05:09:19
+F24 812 mixed_OOD 4 / 24 sec 9.0
+F24 812 mixed_OOD 8 / 24 sec 17.4
+F24 812 mixed_OOD 12 / 24 sec 25.9
+F24 812 mixed_OOD 16 / 24 sec 34.9
+F24 812 mixed_OOD 20 / 24 sec 41.3
+F24 812 mixed_OOD 24 / 24 sec 49.8
+DONE 812 mixed_OOD {'n': 24, 'teacher': {'mean_changed_ticks': 79.17, 'mean_accepted_actions': 201.54, 'mean_continuous_active_ticks': 78.42, 'mean_continuous_changed_ticks': 73.21, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 20, 'numeric_first': 0}, 'NC4': {'H90': 22, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 22, 'H16': 21, 'H90': 12, 'error_types': {'continuous': 8, 'typed_or_causal': 4}}, 'NC3+F23': {'H4': 22, 'H16': 21, 'H90': 20, 'error_types': {'typed_or_causal': 4}}, 'NC4+F22': {'H4': 23, 'H16': 23, 'H90': 13, 'error_types': {'continuous': 9, 'typed_or_causal': 2}}, 'NC4+F23': {'H4': 23, 'H16': 23, 'H90': 22, 'error_types': {'typed_or_causal': 2}}}, 'oracle_action_continuous': {'F23': {'H90': 24}, 'F22': {'H90': 15}}}
+START mixed_OOD 814 2026-11-06T05:10:13
+F24 814 mixed_OOD 4 / 24 sec 9.1
+F24 814 mixed_OOD 8 / 24 sec 16.0
+F24 814 mixed_OOD 12 / 24 sec 24.5
+F24 814 mixed_OOD 16 / 24 sec 33.5
+F24 814 mixed_OOD 20 / 24 sec 42.1
+F24 814 mixed_OOD 24 / 24 sec 48.4
+DONE 814 mixed_OOD {'n': 24, 'teacher': {'mean_changed_ticks': 75.58, 'mean_accepted_actions': 193.38, 'mean_continuous_active_ticks': 75.0, 'mean_continuous_changed_ticks': 69.5, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 22, 'numeric_first': 0}, 'NC4': {'H90': 22, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 24, 'H16': 22, 'H90': 11, 'error_types': {'continuous': 11, 'typed_or_causal': 2}}, 'NC3+F23': {'H4': 24, 'H16': 22, 'H90': 22, 'error_types': {'typed_or_causal': 2}}, 'NC4+F22': {'H4': 24, 'H16': 22, 'H90': 11, 'error_types': {'continuous': 11, 'typed_or_causal': 2}}, 'NC4+F23': {'H4': 24, 'H16': 22, 'H90': 22, 'error_types': {'typed_or_causal': 2}}}, 'oracle_action_continuous': {'F23': {'H90': 24}, 'F22': {'H90': 11}}}
+START typed_recombination 811 2026-11-06T05:11:06
+F24 811 typed_recombination 4 / 24 sec 5.1
+F24 811 typed_recombination 8 / 24 sec 9.7
+F24 811 typed_recombination 12 / 24 sec 13.2
+F24 811 typed_recombination 16 / 24 sec 20.3
+F24 811 typed_recombination 20 / 24 sec 24.9
+F24 811 typed_recombination 24 / 24 sec 28.1
+DONE 811 typed_recombination {'n': 24, 'teacher': {'mean_changed_ticks': 65.21, 'mean_accepted_actions': 116.08, 'mean_continuous_active_ticks': 66.08, 'mean_continuous_changed_ticks': 58.25, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 7, 'numeric_first': 0}, 'NC4': {'H90': 7, 'numeric_first': 0}}, 'joint': {'NC3+F22': {'H4': 13, 'H16': 10, 'H90': 7, 'error_types': {'typed_or_causal': 15, 'continuous': 2}}, 'NC3+F23': {'H4': 13, 'H16': 10, 'H90': 7, 'error_types': {'typed_or_causal': 17}}, 'NC4+F22': {'H4': 13, 'H16': 10, 'H90': 7, 'error_types': {'typed_or_causal': 15, 'continuous': 2}}, 'NC4+F23': {'H4': 13, 'H16': 10, 'H90': 7, 'error_types': {'typed_or_causal': 17}}}, 'oracle_action_continuous': {'F23': {'H90': 24}, 'F22': {'H90': 16}}}
+START typed_recombination 812 2026-11-06T05:11:38
+F24 812 typed_recombination 4 / 24 sec 9.7
+F24 812 typed_recombination 8 / 24 sec 18.4
+F24 812 typed_recombination 12 / 24 sec 25.8
+F24 812 typed_recombination 16 / 24 sec 33.1
+F24 812 typed_recombination 20 / 24 sec 38.0
+F24 812 typed_recombination 24 / 24 sec 42.2
+DONE 812 typed_recombination {'n': 24, 'teacher': {'mean_changed_ticks': 54.12, 'mean_accepted_actions': 93.42, 'mean_continuous_active_ticks': 53.92, 'mean_continuous_changed_ticks': 46.21, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 8, 'numeric_first': 6}, 'NC4': {'H90': 11, 'numeric_first': 2}}, 'joint': {'NC3+F22': {'H4': 17, 'H16': 12, 'H90': 7, 'error_types': {'typed_or_causal': 9, 'typed_numeric': 5, 'continuous': 3}}, 'NC3+F23': {'H4': 17, 'H16': 12, 'H90': 7, 'error_types': {'continuous': 1, 'typed_or_causal': 10, 'typed_numeric': 6}}, 'NC4+F22': {'H4': 16, 'H16': 12, 'H90': 11, 'error_types': {'typed_or_causal': 11, 'typed_numeric': 2}}, 'NC4+F23': {'H4': 16, 'H16': 12, 'H90': 9, 'error_types': {'continuous': 2, 'typed_or_causal': 11, 'typed_numeric': 2}}}, 'oracle_action_continuous': {'F23': {'H90': 22}, 'F22': {'H90': 17}}}
+START typed_recombination 814 2026-11-06T05:12:25
+F24 814 typed_recombination 4 / 24 sec 5.7
+F24 814 typed_recombination 8 / 24 sec 9.8
+F24 814 typed_recombination 12 / 24 sec 13.7
+F24 814 typed_recombination 16 / 24 sec 17.7
+F24 814 typed_recombination 20 / 24 sec 22.6
+F24 814 typed_recombination 24 / 24 sec 26.1
+DONE 814 typed_recombination {'n': 24, 'teacher': {'mean_changed_ticks': 58.5, 'mean_accepted_actions': 100.29, 'mean_continuous_active_ticks': 57.67, 'mean_continuous_changed_ticks': 50.21, 'zero_action_episodes': 0}, 'typed': {'NC3': {'H90': 6, 'numeric_first': 0}, 'NC4': {'H90': 7, 'numeric_first': 2}}, 'joint': {'NC3+F22': {'H4': 13, 'H16': 7, 'H90': 6, 'error_types': {'typed_or_causal': 18}}, 'NC3+F23': {'H4': 13, 'H16': 7, 'H90': 5, 'error_types': {'typed_or_causal': 18, 'continuous': 1}}, 'NC4+F22': {'H4': 14, 'H16': 7, 'H90': 7, 'error_types': {'typed_or_causal': 15, 'typed_numeric': 2}}, 'NC4+F23': {'H4': 14, 'H16': 7, 'H90': 7, 'error_types': {'typed_or_causal': 15, 'typed_numeric': 2}}}, 'oracle_action_continuous': {'F23': {'H90': 23}, 'F22': {'H90': 20}}}
+REPORT REJECT_F24_PROMOTION {'primary_gain_vs_NC3_F23': False, 'primary_gain_vs_NC4_F22': True, 'recombination_nonregression_NC3_F23': True, 'recombination_nonregression_NC4_F22': False, 'nonvacuous': True}
+DONE_ALL 2026-11-06T05:12:57

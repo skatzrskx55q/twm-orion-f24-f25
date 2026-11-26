@@ -1,0 +1,16 @@
+Working directory: <temporary-tree>/research/TWM_ORION_F24_F25_RESEARCH_CYCLE
+Command: ['<python-env>/bin/python', 'verify_release.py']
+MANIFEST PASS 277
+TESTS PASSED: exact shared-node binding, finite, support permutation invariant, inference isolation
+API SMOKE PASS: {'requested_mask': 14, 'selected_bindings': ((1, 12), (2, 24), (3, 0)), 'accepted': True, 'numeric_invalid': False, 'relation_conflicts': 0, 'continuous_action_edges': 3}
+Traceback (most recent call last):
+  File "<temporary-tree>/research/TWM_ORION_F24_F25_RESEARCH_CYCLE/verify_release.py", line 63, in <module>
+    checksums();imports_and_checks()
+                ~~~~~~~~~~~~~~~~~~^^
+  File "<temporary-tree>/research/TWM_ORION_F24_F25_RESEARCH_CYCLE/verify_release.py", line 45, in imports_and_checks
+    check_row('mixed_OOD',811,0)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<temporary-tree>/research/TWM_ORION_F24_F25_RESEARCH_CYCLE/verify_release.py", line 43, in check_row
+    assert got==saved,('F24 mismatch',suite,seed,ep)
+           ^^^^^^^^^^
+AssertionError: ('F24 mismatch', 'mixed_OOD', 811, 0)

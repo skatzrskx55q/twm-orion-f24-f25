@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-06",
+  "project": "TWM ORION",
+  "stages": [
+    "F24",
+    "F25"
+  ],
+  "official_baseline": "NC4",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "parent_archive": "TWM_ORION_F24/upstream_NC4.zip",
+  "parent_sha256": "3d108ecdc71fb387c996957fbfdc075744f7e0146c862779000b7eb5baa45cee",
+  "F24_protocol_sha256": "a2610df5540a9c58bc080652fbe3eadd27cfae243eaf83c5ce427ec1e4b48b93",
+  "F25_protocol_sha256": "310bff075f3b8d6842389a46d7d3833381791411029ccb052ea45a3c1f34e41e",
+  "F24_decision": "REJECT_F24_PROMOTION",
+  "F25_decision": "REJECT_F25_PROMOTION",
+  "novel_joint_H90_96": {
+    "NC3+F22": 35,
+    "NC3+F23": 61,
+    "NC4+F22": 54,
+    "NC4+F23": 93
+  },
+  "no_new_trainable_checkpoints": true
+}

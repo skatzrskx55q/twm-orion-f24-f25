@@ -1,0 +1,3 @@
+Working directory: <temporary-tree>/research/TWM_ORION_F24_F25_RESEARCH_CYCLE
+Command: ['<python-env>/bin/python', 'TWM_ORION_F24/code/api.py']
+API SMOKE PASS: {'requested_mask': 14, 'selected_bindings': ((1, 12), (2, 24), (3, 0)), 'accepted': True, 'numeric_invalid': False, 'relation_conflicts': 0, 'continuous_action_edges': 3}

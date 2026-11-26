@@ -1,0 +1,21 @@
+{
+  "stage": "F24-SUPPORT-ABLATION",
+  "status": "FROZEN_BEFORE_ABLATION",
+  "purpose": "Check causal use of support on fresh hybrid episodes under oracle-gated typed actions; NOT an inference baseline and not a promotion metric",
+  "new_seed_base": 972410000,
+  "episodes_per_checkpoint_seed": 12,
+  "seeds": [
+    811,
+    812,
+    814
+  ],
+  "same_intervention_inputs_for_true_and_alternative_law": true,
+  "alternative": "opposite held-out coefficient sign and next held-out response family",
+  "models": [
+    "F23_true_support",
+    "F23_wrong_support",
+    "F22_true_support"
+  ],
+  "metric": "continuous 90-step full state max absolute tolerance 0.05",
+  "no_model_selection": true
+}

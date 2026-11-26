@@ -1,0 +1,92 @@
+{
+  "stage": "F25",
+  "protocol_sha256": "310bff075f3b8d6842389a46d7d3833381791411029ccb052ea45a3c1f34e41e",
+  "high_amplitude": {
+    "n": 96,
+    "teacher": {
+      "mean_changed_ticks": 74.38,
+      "mean_accepted_actions": 149.96,
+      "mean_continuous_active_ticks": 72.23,
+      "mean_continuous_changed_ticks": 58.3,
+      "zero_action_episodes": 0
+    },
+    "typed": {
+      "NC3": {
+        "H90": 62,
+        "numeric_first": 0
+      },
+      "NC4": {
+        "H90": 94,
+        "numeric_first": 0
+      }
+    },
+    "joint": {
+      "NC3+F22": {
+        "H4": 80,
+        "H16": 67,
+        "H90": 35,
+        "error_types": {
+          "typed_or_causal": 30,
+          "continuous": 31
+        }
+      },
+      "NC3+F23": {
+        "H4": 80,
+        "H16": 73,
+        "H90": 61,
+        "error_types": {
+          "typed_or_causal": 34,
+          "continuous": 1
+        }
+      },
+      "NC4+F22": {
+        "H4": 95,
+        "H16": 86,
+        "H90": 54,
+        "error_types": {
+          "continuous": 41,
+          "typed_or_causal": 1
+        }
+      },
+      "NC4+F23": {
+        "H4": 95,
+        "H16": 95,
+        "H90": 93,
+        "error_types": {
+          "continuous": 1,
+          "typed_or_causal": 2
+        }
+      }
+    },
+    "oracle_action_continuous": {
+      "F23": {
+        "H90": 95
+      },
+      "F22": {
+        "H90": 54
+      }
+    }
+  },
+  "F24_original_gate": {
+    "primary_gain_vs_NC3_F23": false,
+    "primary_gain_vs_NC4_F22": true,
+    "recombination_nonregression_NC3_F23": true,
+    "recombination_nonregression_NC4_F22": false,
+    "nonvacuous": true
+  },
+  "F24_original_decision": "REJECT_F24_PROMOTION",
+  "tests": {
+    "high_vs_NC3_F23": true,
+    "high_vs_NC4_F22": true,
+    "F24_mixed_nonregression": true,
+    "F24_typed_nonregression": false,
+    "nonvacuous_accepted": true,
+    "nonvacuous_continuous": true,
+    "zero_action_episodes": true
+  },
+  "gains_pp": {
+    "NC4+F23_vs_NC3+F23": 33.33333333333333,
+    "NC4+F23_vs_NC4+F22": 40.625
+  },
+  "decision": "REJECT_F25_PROMOTION"
+}
